@@ -1,0 +1,187 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+body{
+background-color: rgb(5, 189, 206);
+background-image: url(imgdevelop.jpg);
+background-size: cover;
+
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+   }
+   
+   nav{
+       padding: 1rem;
+       background: linear-gradient(45dog,#d2001a,#0000ff);
+       animation: color 12s ease-in-out infinite;
+       background-image: url(pupal.png);
+   }
+   
+   .nav-con{
+       display: flex;
+       justify-content: space-between;
+   }
+   
+   .logo a {
+   font-size: 39px; 
+   text-decoration: none; 
+   color: rgb(255, 255, 255);
+   text-shadow: rgb(0, 0, 0) 0.5em 0.3em 0.3em;
+ 
+   
+   }
+   
+   .menu {
+       display: flex; 
+       list-style: none;
+       align-items: center;
+   }
+   
+   .menu li{
+       margin: 0 1rem;
+   }
+   
+   .menu li a{
+       color: rgb(255, 255, 255);
+       text-decoration: none;
+       border: 3px solid black;
+       border-radius: 50%;
+       padding: .3rem .3rem;
+       background-color: rgb(0, 66, 172);
+       text-shadow: rgb(0, 0, 0) 0.1em 0.1em 0.1em;
+       box-shadow: rgb(0, 0, 0) 0.3em 0.1em 0.1em;
+   }
+
+
+   .menu a:hover{   /*hover=ตัวปรับเเต่งเมื่อเมาส์ชี้*/
+    font-size: 150%;
+    border-radius:  100%;
+    padding: 1rem;
+    transition: 0.3s;
+}
+
+.logo :hover{
+    font-size: 250%;
+    background-color: rgb(0, 66, 172);
+    border-radius: 100%;
+    padding: 0.8rem;
+    transition: 0.3s;
+}
+   
+   .container{
+       max-width: 1100px; /*max-width = กำหนดขอบเขตของcontainer*/
+       margin: 0 auto;
+   }
+   
+
+
+.containernunimg{
+    max-width: 1800px;
+    margin: 0 auto;              
+    display: flex; /*สร้างBoxขึ้นมาเพื่อเอาไว้ใส่content*/
+    font-size: 20px;
+    justify-content: space-between;    
+}                                   /*border: 1px solid red = เส้นตีกรอบ*/
+
+.coninfo{
+    list-style: none;
+    display: flex;
+    align-items: center;
+
+}
+
+.coninfo li a{
+    text-decoration: none;
+    list-style: none;
+    color: rgb(0, 0, 0);
+    margin: .5rem 1rem;
+    font-size: 40px;
+
+}
+
+
+.containernunimg img{
+    border-radius: 70%;
+    border: 0.1px solid rgb(244, 253, 255);
+    box-shadow: rgb(0, 0, 0) 0.8em 0.6em 0.6em;;
+}
+
+
+
+.containernunimg{
+    max-width: 1800px;
+    margin: 0 auto;
+                   
+    display: flex; /*สร้างBoxขึ้นมาเพื่อเอาไว้ใส่content*/
+    font-size: 20px;
+    justify-content: space-between;    
+}                                   /*border: 1px solid red = เส้นตีกรอบ*/
+
+.coninfo{
+    list-style: none;
+    display: flex;
+    align-items: center;
+
+}
+
+.coninfo li a{
+    text-decoration: none;
+    list-style: none;
+    color: rgb(0, 0, 0);
+    margin: .5rem 1rem;
+    font-size: 40px;
+
+    border-radius: 10%;
+    box-shadow: rgb(0, 0, 0) 0.2em 0.1em 0.1em;
+
+}
+.coninfo p{
+    margin: 1rem;
+    display: flex;
+  
+    border-radius: 30%;
+    padding: .5rem 3rem;
+    border: 2px solid rgb(0, 0, 0);
+    left: 15%;
+    color: white;
+    text-shadow: rgb(0, 0, 0) 0.1em 0.5em 0.5em;
+    box-shadow: rgb(0, 0, 0) 0.5em 0.1em 0.1em;;
+}
+
+
+.containernunimg1{
+    max-width: 1900px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(167, 245, 245);
+    border-radius: 40%;
+    background-image: url(blur.jpg);
+}
+
+.coninfo1 {
+    list-style: none;
+    display: flex;
+    align-items: center;
+}
+
+.coninfo1 h1{
+    padding: .3rem 3rem;
+    color: white;
+    text-shadow: rgb(0, 0, 0) 0.1em 0.1em 0.2em;
+}
+.containernunimg1 img{
+border-radius: 40%;
+max-width: 64%;
+box-shadow: rgb(0, 0, 0) 1em 0.6em 0.6em;
+}
+
+

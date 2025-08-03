@@ -1,0 +1,44 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+nav{
+    padding: 10rem;
+    background-color: rgb(50, 50, 184);
+    text-align: center;
+    color: aliceblue;
+    font-size: 400%;
+}
+
+.container1{
+    max-width: 100%;
+    border: 1px solid red;
+    padding: 5rem;
+    text-align: center;
+    list-style: none;
+    font-size: 400%;
+    
+}
+
+.menuitshop{
+    display: flex;
+    justify-content: center;
+    margin: 1rem 1rem 1rem; /*เว้นระยะห่างของตัวหนังสือเมนู*/
+    cursor: pointer;
+}
+
+li a{
+    margin-right: 800px;
+    cursor: pointer;
+
+}
+
+
+
+
+
+
+
+

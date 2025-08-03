@@ -1,0 +1,36 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.btn{
+ border-radius: 80%;
+ padding: 5rem;
+ background-color: aqua;
+}
+
+.btn :hover{
+    background-color: #d32f2f;
+
+    
+}
+
+.custom-button {
+    background-color: #4CAF50; /* สีพื้นหลัง */
+    border: none; /* ไม่มีขอบ */
+    color: white; /* สีตัวอักษร */
+    padding: 15px 32px; /* ระยะห่างด้านใน */
+    text-align: center; /* จัดเรียงข้อความตรงกลาง */
+    text-decoration: none; /* ไม่มีขีดเส้นใต้ */
+    display: inline-block; /* แสดงเป็นอินไลน์บล็อก */
+    font-size: 16px; /* ขนาดตัวอักษร */
+    margin: 4px 2px; /* ระยะห่างด้านนอก */
+    cursor: pointer; /* เปลี่ยนรูปเคอร์เซอร์เมื่อชี้ */
+    border-radius: 12px; /* มุมโค้งมน */
+    transition: background-color 9s ease; /* เอฟเฟกต์เปลี่ยนสีพื้นหลัง */
+}
+
+.custom-button:hover {
+    background-color: #f8fff8; /* สีพื้นหลังเมื่อชี้ */
+}
